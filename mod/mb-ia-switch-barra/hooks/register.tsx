@@ -182,7 +182,8 @@ export const register: Register = on => {
     return (
       <Box flexDirection="column" gap={term ? 0 : 1}>
         <Box flexDirection="row" alignItems="center" gap={1}>
-          <Text size="caption" dimColor>delegar</Text>
+          <Box key="titulo"><Text bold color="#007EB3">MB IA Switch</Text></Box>
+          <Text size="caption" dimColor>· delegar</Text>
           {MODOS.map(m => (
             <Button
               key={`modo-${m}`}

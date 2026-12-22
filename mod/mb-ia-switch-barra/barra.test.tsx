@@ -5,7 +5,7 @@ const PAINEL = { plugin: 'mb-ia-switch-barra', component: 'AbovePrompt', props: 
 test('o painel mostra o Claude, o seletor e os botoes no app e no terminal', async $ => {
   for (const surface of ['desktop', 'terminal'] as const) {
     const ui = await $.ui.mount({ ...PAINEL, surface })
-    for (const key of ['claude', 'modo-auto', 'modo-max', 'status', 'gasto', 'checklist', 'conselheiro', 'esconder']) {
+    for (const key of ['titulo', 'claude', 'modo-auto', 'modo-max', 'status', 'gasto', 'checklist', 'conselheiro', 'esconder']) {
       expect(await ui.find({ key })).toBeDefined()
     }
     await ui.unmount()
