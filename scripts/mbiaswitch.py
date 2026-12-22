@@ -45,7 +45,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-VERSAO = "0.4.0"
+VERSAO = "0.5.0"
 PASTA_LOCAL = Path(os.environ.get("MB_IA_SWITCH_LOCAL") or Path.home() / ".mb-ia-switch")        # config (so o caminho do cofre) e barra.json
 CONFIG = PASTA_LOCAL / "config.json"
 BARRA = PASTA_LOCAL / "barra.json"                  # lido pelo mod da barra no app
@@ -693,7 +693,32 @@ def calcular_barra() -> dict:
                 depois[0]["estado"] = "proxima"
     for l in linhas:
         l.pop("ultimo", None)
-    return {"versao": VERSAO, "atualizado": dt.datetime.now().isoformat(timespec="seconds"), "motores": linhas}
+    return {"versao": VERSAO, "atualizado": dt.datetime.now().isoformat(timespec="seconds"), "motores": linhas,
+            "hoje": resumo_hoje(perfil, uso)}
+
+
+def resumo_hoje(perfil: list[dict], uso: list[dict]) -> dict:
+    """Numeros do painel: o que as auxiliares fizeram hoje."""
+    ini = inicio_periodo("dia")
+    por_id = {m["id"]: m for m in perfil}
+    r = {"pedidos": 0, "tokens": 0, "imagens": 0, "trocas": 0, "custo_usd": 0.0, "estimado": False}
+    for e in uso:
+        if e.get("t", 0) < ini:
+            continue
+        if e.get("esgotou"):
+            r["trocas"] += 1
+            continue
+        m = por_id.get(e.get("ia")) or CATALOGO.get(e.get("ia"), {})
+        r["pedidos"] += 1
+        if m.get("unidade", "tokens") == "tokens":
+            r["tokens"] += e.get("qtd", 0)
+            r["estimado"] |= bool(e.get("estimado"))
+        else:
+            r["imagens"] += e.get("qtd", 0)
+        if m.get("pago") and m.get("custo_unit"):
+            r["custo_usd"] += m["custo_unit"] * e.get("qtd", 0)
+    r["custo_usd"] = round(r["custo_usd"], 2)
+    return r
 
 
 def atualizar_barra() -> dict:

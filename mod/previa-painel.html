@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Previa do painel MB IA Switch</title>
+<style>
+ body{margin:0;background:#fff;font-family:"Segoe UI",system-ui,sans-serif;color:#1f1f1f;padding:28px 18px}
+ .painel{width:640px;background:#f2f2f2;border-radius:14px;padding:12px 14px 10px}
+ .l1{display:flex;align-items:center;gap:6px}
+ .rot{font-size:11px;color:#777;margin-right:4px}
+ .seg{display:flex;gap:2px}
+ .seg span{font-size:14px;padding:5px 11px;border-radius:9px;color:#666}
+ .seg .on{background:#1f1f1f;color:#fff;font-weight:600}
+ .bt{margin-left:auto;display:flex;gap:18px;font-size:14px}
+ hr{border:0;border-top:1px solid #ddd;margin:9px 0}
+ .nums{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0}
+ .nums div{padding:0 12px;border-left:1px solid #ddd}.nums div:first-child{border-left:0;padding-left:0}
+ .k{font-size:11px;color:#777}.v{font-size:15px;font-weight:700;margin-top:2px}.s{font-size:11px;color:#888}
+ .chips{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;margin-top:9px}
+ .chip{display:flex;align-items:center;gap:5px}.dot{width:8px;height:8px;border-radius:50%}
+ .trk{width:46px;height:3px;background:#d6d6d6;border-radius:2px}.fil{height:3px;border-radius:2px}
+ .caixa{width:640px;margin-top:8px;border:1px solid #ddd;border-radius:14px;padding:12px 14px;color:#999;font-size:14px}
+ .nota{width:640px;font-size:12px;color:#555;margin-top:18px;line-height:1.5}
+</style></head><body>
+<div class="painel">
+ <div class="l1">
+  <span class="rot">delegar</span>
+  <div class="seg"><span>off</span><span>leve</span><span class="on">auto</span><span>máx</span></div>
+  <div class="bt"><span>Status</span><span>Gasto</span><span>Checklist</span><span>Conselheiro</span><span>×</span></div>
+ </div>
+ <hr>
+ <div class="nums">
+  <div><div class="k">Claude (plano)</div><div class="v">5h 34% · 7d 12%</div><div class="s">janela real do app</div></div>
+  <div><div class="k">auxiliares hoje</div><div class="v">18,4k tokens · 4 img</div><div class="s">7 pedidos · 1 troca de reserva</div></div>
+  <div><div class="k">poupado do Claude</div><div class="v">~22k tokens</div><div class="s">estimado · custo pago US$ 0,00</div></div>
+ </div>
+ <div class="chips">
+  <span class="chip"><span class="dot" style="background:#1a7f37"></span>Gemini (agy) 12,1k <span class="trk"><span class="fil" style="display:block;width:30%;background:#1a7f37"></span></span></span>
+  <span class="chip"><span class="dot" style="background:#3b82f6"></span>ChatGPT (codex) 6,3k</span>
+  <span class="chip"><span class="dot" style="background:#cf222e"></span>OpenRouter esgotou, volta 00:00</span>
+  <span class="chip"><span class="dot" style="background:#1a7f37"></span>Pollinations 4 img</span>
+  <span class="chip"><span class="dot" style="background:#aaa"></span>NVIDIA (sem login)</span>
+ </div>
+</div>
+<div class="caixa">+ &nbsp;Digite / para comandos</div>
+<div class="nota"><b>Prévia com números de exemplo.</b><br>
+<b>delegar</b>: off = o Claude faz tudo · leve = só imagem e vídeo · auto = imagem, vídeo e texto em volume (padrão) · máx = tudo que não for decisão, código ou dado sensível.<br>
+<b>Botões</b>: mostram o status, o gasto do dia e o checklist sem gastar o Claude; Conselheiro chama o Opus para revisar; × esconde o painel.</div>
+</body></html>

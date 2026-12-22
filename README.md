@@ -70,11 +70,28 @@ python mbiaswitch.py barra
 
  Saída em `<cofre>/Claude/MB IA Switch/saidas/AAAA-MM-DD/`, registro em `Registro.md` e uso em `uso.json`.
 
-## Barra de uso
+## Painel de uso (acima da caixa de texto)
 
-Uma faixa fina acima da caixa onde você digita: uma entrada por IA, **verde** em uso, **azul** próxima, **vermelho** esgotada, cinza sem login; `~` = estimado. O Claude aparece em % real da janela de 5 h e 7 dias (o plano não informa tokens). Os outros motores mostram os tokens/imagens do período (tokens reais quando a API informa; senão estimados) e a cota, quando você a coloca no perfil.
+![Painel](mod/previa-painel.png)
 
-- **App Claude (desktop):** o mod está em `mod/mb-ia-switch-barra`. Para testar numa sessão: `claude --plugin-dir "<pasta>\mod\mb-ia-switch-barra"`. O `×` esconde a faixa.
+- **Seletor "delegar":** diz ao Claude quanto ele passa para as IAs auxiliares, e a escolha fica salva.
+  - **off:** o Claude faz tudo;
+  - **leve:** só imagem e vídeo;
+  - **auto:** imagem, vídeo e texto em volume;
+  - **máx:** toda execução que não for decisão, código ou dado sensível.
+- **Botões:**
+  - **Status**, **Gasto** e **Checklist** rodam o script e mostram o resultado no próprio painel, sem gastar o Claude;
+  - **Conselheiro** pede ao Claude para chamar o subagente Opus;
+  - **×** esconde o painel.
+- **Números:**
+  - o Claude em % real das janelas de 5 h e 7 dias (o plano não informa tokens);
+  - o que as auxiliares fizeram hoje (tokens, imagens, pedidos, trocas de reserva);
+  - quanto foi poupado do Claude (estimado) e o custo pago.
+- **Uma entrada por IA:** **verde** em uso, **azul** a próxima, **vermelho** esgotada (com a hora em que volta), cinza sem login; `~` quer dizer estimado.
+
+Ideia do painel inspirada no do [ponytail](https://github.com/DietrichGebert/ponytail) (MIT), escrito do zero.
+
+- **App Claude (desktop):** o mod está em `mod/mb-ia-switch-barra`. Para testar numa sessão: `claude --plugin-dir "<pasta>\mod\mb-ia-switch-barra"`. O `×` esconde o painel.
 - **Terminal:** no `~/.claude/settings.json`:
   ```json
   "statusLine": { "type": "command", "command": "python C:/Users/<voce>/.claude/skills/mb-ia-switch/scripts/mbiaswitch.py barra --statusline" }
