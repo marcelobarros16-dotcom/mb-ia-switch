@@ -1,0 +1,6 @@
+{
+  "name": "mb-ia-switch-barra",
+  "version": "0.2.0",
+  "description": "Faixa fina acima do chat com o uso de cada IA da MB IA Switch: verde em uso, azul proxima, vermelho esgotada",
+  "types": "./types/index.d.ts"
+}

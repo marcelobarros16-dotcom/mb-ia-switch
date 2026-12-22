@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Prévia da barra MB IA Switch</title>
+<style>
+  body{margin:0;background:#f5f4ef;font-family:"Segoe UI",system-ui,sans-serif;color:#1f1e1b}
+  .wrap{width:760px;margin:24px auto}
+  .nota{font-size:12px;color:#8a877f;margin-bottom:10px}
+  .chat{height:120px;border-radius:12px;background:#fff;border:1px solid #e4e1d8;padding:14px;font-size:14px;color:#6b6860}
+  .faixa{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:flex-start;padding:8px 4px 6px}
+  .chip{min-width:120px;display:flex;flex-direction:column;gap:3px}
+  .t{font-size:11.5px;white-space:nowrap}.t b{font-weight:500;color:#1f1e1b}.t span{color:#8a877f}
+  .trilho{height:3px;border-radius:2px;background:#e4e1d8;overflow:hidden}.nivel{height:3px;border-radius:2px}
+  .x{margin-left:auto;font-size:13px;color:#8a877f;border:none;background:none}
+  .prompt{border-radius:14px;background:#fff;border:1px solid #d9d5ca;padding:14px 16px;font-size:14px;color:#a19e95;height:44px}
+  .verde{color:#2f9e44}.azul{color:#3b82f6}.vermelho{color:#e03131}.cinza{color:#b0ada4}
+  .bg-verde{background:#2f9e44}.bg-azul{background:#3b82f6}.bg-vermelho{background:#e03131}
+  .leg{font-size:11px;color:#8a877f;margin-top:10px}
+</style></head><body><div class="wrap">
+<div class="nota">Prévia (números de exemplo). Fica fixa logo acima da caixa onde você digita, no app Claude.</div>
+<div class="chat">… conversa …</div>
+<div class="faixa">
+  <div class="chip"><div class="t verde">● <b>Claude</b> <span>5h 34% · 7d 12%</span></div><div class="trilho"><div class="nivel bg-verde" style="width:34%"></div></div></div>
+  <div class="chip"><div class="t verde">● <b>Gemini (Antigravity)</b> <span>~120k</span></div></div>
+  <div class="chip"><div class="t azul">● <b>ChatGPT (Codex)</b> <span>48k</span></div></div>
+  <div class="chip"><div class="t vermelho">● <b>OpenRouter :free</b> <span>~31k acabou</span></div><div class="trilho"><div class="nivel bg-vermelho" style="width:100%"></div></div></div>
+  <div class="chip"><div class="t verde">● <b>Cloudflare FLUX</b> <span>12/230 img</span></div><div class="trilho"><div class="nivel bg-verde" style="width:5%"></div></div></div>
+  <div class="chip"><div class="t azul">● <b>Pollinations</b> <span>2 img</span></div></div>
+  <button class="x">×</button>
+</div>
+<div class="prompt">Responder…</div>
+<div class="leg"><span class="verde">●</span> em uso &nbsp; <span class="azul">●</span> próxima da fila &nbsp; <span class="vermelho">●</span> acabou &nbsp; <span class="cinza">●</span> sem login &nbsp;·&nbsp; ~ = estimado &nbsp;·&nbsp; barra fina só onde há cota conhecida; Claude = % real da janela de 5 h e 7 dias (o plano não informa tokens)</div>
+</div></body></html>

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="562" viewBox="0 0 760 562" font-family="Segoe UI, Arial, sans-serif">
+<rect width="760" height="562" fill="#ffffff"/>
+<text x="20" y="30" font-size="18" font-weight="600" fill="#222">MB IA Switch: qual IA usar para cada tarefa</text>
+<text x="20" y="50" font-size="12" fill="#666">Nota 0 a 5 (qualidade + cota grátis). — = não faz. Dados de 22/12/2026.</text>
+<text x="325.0" y="82" font-size="13" font-weight="600" text-anchor="middle" fill="#333">Texto</text>
+<text x="435.0" y="82" font-size="13" font-weight="600" text-anchor="middle" fill="#333">Imagem</text>
+<text x="545.0" y="82" font-size="13" font-weight="600" text-anchor="middle" fill="#333">Vídeo</text>
+<text x="655.0" y="82" font-size="13" font-weight="600" text-anchor="middle" fill="#333">Automático</text>
+<text x="258" y="117.0" font-size="13" text-anchor="end" fill="#222">Antigravity CLI (AI Pro)</text>
+<rect x="272" y="94" width="106" height="36" rx="4" fill="#1f6fb8"/>
+<text x="325.0" y="117.0" font-size="14" text-anchor="middle" fill="#fff">5</text>
+<rect x="382" y="94" width="106" height="36" rx="4" fill="#f1f1ef"/>
+<text x="435.0" y="117.0" font-size="14" text-anchor="middle" fill="#333">—</text>
+<rect x="492" y="94" width="106" height="36" rx="4" fill="#f1f1ef"/>
+<text x="545.0" y="117.0" font-size="14" text-anchor="middle" fill="#333">—</text>
+<rect x="602" y="94" width="106" height="36" rx="4" fill="#1f6fb8"/>
+<text x="655.0" y="117.0" font-size="14" text-anchor="middle" fill="#fff">5</text>
+<text x="258" y="157.0" font-size="13" text-anchor="end" fill="#222">ChatGPT via Codex CLI (plano)</text>
+<rect x="272" y="134" width="106" height="36" rx="4" fill="#1f6fb8"/>
+<text x="325.0" y="157.0" font-size="14" text-anchor="middle" fill="#fff">5</text>
+<rect x="382" y="134" width="106" height="36" rx="4" fill="#f1f1ef"/>
+<text x="435.0" y="157.0" font-size="14" text-anchor="middle" fill="#333">—</text>
+<rect x="492" y="134" width="106" height="36" rx="4" fill="#f1f1ef"/>
+<text x="545.0" y="157.0" font-size="14" text-anchor="middle" fill="#333">—</text>
+<rect x="602" y="134" width="106" height="36" rx="4" fill="#1f6fb8"/>
+<text x="655.0" y="157.0" font-size="14" text-anchor="middle" fill="#fff">5</text>
+<text x="258" y="197.0" font-size="13" text-anchor="end" fill="#222">Gemini app / Flow (AI Pro)</text>
+<rect x="272" y="174" width="106" height="36" rx="4" fill="#4a8fcf"/>
+<text x="325.0" y="197.0" font-size="14" text-anchor="middle" fill="#fff">4</text>
+<rect x="382" y="174" width="106" height="36" rx="4" fill="#1f6fb8"/>
+<text x="435.0" y="197.0" font-size="14" text-anchor="middle" fill="#fff">5</text>
+<rect x="492" y="174" width="106" height="36" rx="4" fill="#4a8fcf"/>
+<text x="545.0" y="197.0" font-size="14" text-anchor="middle" fill="#fff">4</text>
+<rect x="602" y="174" width="106" height="36" rx="4" fill="#f1f1ef"/>
+<text x="655.0" y="197.0" font-size="14" text-anchor="middle" fill="#333">—</text>
+<text x="258" y="237.0" font-size="13" text-anchor="end" fill="#222">Gemini API (chave, imagem paga)</text>
+<rect x="272" y="214" width="106" height="36" rx="4" fill="#4a8fcf"/>
+<text x="325.0" y="237.0" font-size="14" text-anchor="middle" fill="#fff">4</text>
+<rect x="382" y="214" width="106" height="36" rx="4" fill="#4a8fcf"/>
+<text x="435.0" y="237.0" font-size="14" text-anchor="middle" fill="#fff">4</text>
+<rect x="492" y="214" width="106" height="36" rx="4" fill="#7fb2e0"/>
+<text x="545.0" y="237.0" font-size="14" text-anchor="middle" fill="#333">3</text>
+<rect x="602" y="214" width="106" height="36" rx="4" fill="#1f6fb8"/>
+<text x="655.0" y="237.0" font-size="14" text-anchor="middle" fill="#fff">5</text>
+<text x="258" y="277.0" font-size="13" text-anchor="end" fill="#222">NVIDIA NIM (grátis teste)</text>
+<rect x="272" y="254" width="106" height="36" rx="4" fill="#7fb2e0"/>
+<text x="325.0" y="277.0" font-size="14" text-anchor="middle" fill="#333">3</text>
+<rect x="382" y="254" width="106" height="36" rx="4" fill="#f1f1ef"/>
+<text x="435.0" y="277.0" font-size="14" text-anchor="middle" fill="#333">—</text>
+<rect x="492" y="254" width="106" height="36" rx="4" fill="#f1f1ef"/>
+<text x="545.0" y="277.0" font-size="14" text-anchor="middle" fill="#333">—</text>
+<rect x="602" y="254" width="106" height="36" rx="4" fill="#1f6fb8"/>
+<text x="655.0" y="277.0" font-size="14" text-anchor="middle" fill="#fff">5</text>
+<text x="258" y="317.0" font-size="13" text-anchor="end" fill="#222">OpenRouter :free</text>
+<rect x="272" y="294" width="106" height="36" rx="4" fill="#7fb2e0"/>
+<text x="325.0" y="317.0" font-size="14" text-anchor="middle" fill="#333">3</text>
+<rect x="382" y="294" width="106" height="36" rx="4" fill="#f1f1ef"/>
+<text x="435.0" y="317.0" font-size="14" text-anchor="middle" fill="#333">—</text>
+<rect x="492" y="294" width="106" height="36" rx="4" fill="#f1f1ef"/>
+<text x="545.0" y="317.0" font-size="14" text-anchor="middle" fill="#333">—</text>
+<rect x="602" y="294" width="106" height="36" rx="4" fill="#1f6fb8"/>
+<text x="655.0" y="317.0" font-size="14" text-anchor="middle" fill="#fff">5</text>
+<text x="258" y="357.0" font-size="13" text-anchor="end" fill="#222">Ollama (local)</text>
+<rect x="272" y="334" width="106" height="36" rx="4" fill="#b5d3ee"/>
+<text x="325.0" y="357.0" font-size="14" text-anchor="middle" fill="#333">2</text>
+<rect x="382" y="334" width="106" height="36" rx="4" fill="#f1f1ef"/>
+<text x="435.0" y="357.0" font-size="14" text-anchor="middle" fill="#333">—</text>
+<rect x="492" y="334" width="106" height="36" rx="4" fill="#f1f1ef"/>
+<text x="545.0" y="357.0" font-size="14" text-anchor="middle" fill="#333">—</text>
+<rect x="602" y="334" width="106" height="36" rx="4" fill="#4a8fcf"/>
+<text x="655.0" y="357.0" font-size="14" text-anchor="middle" fill="#fff">4</text>
+<text x="258" y="397.0" font-size="13" text-anchor="end" fill="#222">Pollinations</text>
+<rect x="272" y="374" width="106" height="36" rx="4" fill="#f1f1ef"/>
+<text x="325.0" y="397.0" font-size="14" text-anchor="middle" fill="#333">—</text>
+<rect x="382" y="374" width="106" height="36" rx="4" fill="#7fb2e0"/>
+<text x="435.0" y="397.0" font-size="14" text-anchor="middle" fill="#333">3</text>
+<rect x="492" y="374" width="106" height="36" rx="4" fill="#f1f1ef"/>
+<text x="545.0" y="397.0" font-size="14" text-anchor="middle" fill="#333">—</text>
+<rect x="602" y="374" width="106" height="36" rx="4" fill="#4a8fcf"/>
+<text x="655.0" y="397.0" font-size="14" text-anchor="middle" fill="#fff">4</text>
+<text x="258" y="437.0" font-size="13" text-anchor="end" fill="#222">Cloudflare FLUX</text>
+<rect x="272" y="414" width="106" height="36" rx="4" fill="#f1f1ef"/>
+<text x="325.0" y="437.0" font-size="14" text-anchor="middle" fill="#333">—</text>
+<rect x="382" y="414" width="106" height="36" rx="4" fill="#7fb2e0"/>
+<text x="435.0" y="437.0" font-size="14" text-anchor="middle" fill="#333">3</text>
+<rect x="492" y="414" width="106" height="36" rx="4" fill="#f1f1ef"/>
+<text x="545.0" y="437.0" font-size="14" text-anchor="middle" fill="#333">—</text>
+<rect x="602" y="414" width="106" height="36" rx="4" fill="#1f6fb8"/>
+<text x="655.0" y="437.0" font-size="14" text-anchor="middle" fill="#fff">5</text>
+<text x="258" y="477.0" font-size="13" text-anchor="end" fill="#222">Kling (site)</text>
+<rect x="272" y="454" width="106" height="36" rx="4" fill="#f1f1ef"/>
+<text x="325.0" y="477.0" font-size="14" text-anchor="middle" fill="#333">—</text>
+<rect x="382" y="454" width="106" height="36" rx="4" fill="#f1f1ef"/>
+<text x="435.0" y="477.0" font-size="14" text-anchor="middle" fill="#333">—</text>
+<rect x="492" y="454" width="106" height="36" rx="4" fill="#4a8fcf"/>
+<text x="545.0" y="477.0" font-size="14" text-anchor="middle" fill="#fff">4</text>
+<rect x="602" y="454" width="106" height="36" rx="4" fill="#dbe9f6"/>
+<text x="655.0" y="477.0" font-size="14" text-anchor="middle" fill="#333">1</text>
+<text x="20" y="522" font-size="12" fill="#333">Melhor: texto → Antigravity CLI (Google AI Pro) ou Codex CLI (ChatGPT) · imagem → Nano Banana no Gemini app (auto: Cloudflare)</text>
+<text x="20" y="540" font-size="12" fill="#333">vídeo → Veo no Gemini app/Flow. Gemini app/Flow e Kling são manuais (colar o prompt).</text>
+</svg>
