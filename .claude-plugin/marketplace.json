@@ -1,0 +1,11 @@
+{
+  "name": "mb-ia-switch",
+  "owner": { "name": "Marcelo Barros" },
+  "plugins": [
+    {
+      "name": "mb-ia-switch-barra",
+      "source": "./mod/mb-ia-switch-barra",
+      "description": "Painel da MB IA Switch acima da caixa de texto: quanto delegar, botoes e uso de cada IA."
+    }
+  ]
+}

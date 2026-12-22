@@ -91,7 +91,11 @@ python mbiaswitch.py barra
 
 Ideia do painel inspirada no do [ponytail](https://github.com/DietrichGebert/ponytail) (MIT), escrito do zero.
 
-- **App Claude (desktop):** o mod está em `mod/mb-ia-switch-barra`. Para testar numa sessão: `claude --plugin-dir "<pasta>\mod\mb-ia-switch-barra"`. O `×` esconde o painel.
+- **Instalar o painel** (vale em toda conversa). No terminal:
+  ```
+  claude plugin install mb-ia-switch-barra --marketplace marcelobarros16-dotcom/mb-ia-switch
+  ```
+  Ou dentro do Claude Code: `/plugin install mb-ia-switch-barra --marketplace marcelobarros16-dotcom/mb-ia-switch`. No app desktop: **+** ao lado da caixa → Plugins → Add marketplace `marcelobarros16-dotcom/mb-ia-switch` → Add plugin.
 - **Terminal:** no `~/.claude/settings.json`:
   ```json
   "statusLine": { "type": "command", "command": "python C:/Users/<voce>/.claude/skills/mb-ia-switch/scripts/mbiaswitch.py barra --statusline" }

@@ -118,6 +118,12 @@ export const register: Register = on => {
     return { sections: [...r.sections, { id: `${P}:modo`, text: texto, scope: 'session' as const }] }
   })
 
+  // O Marcelo pediu: o painel do ponytail sai da faixa enquanto o nosso estiver ligado.
+  on('ui.render', { component: 'AbovePromptList' }, async ($, e, next) => {
+    if (await read($, isHidden)) return next(e)
+    return next({ ...e, props: { ...e.props, rows: e.props.rows.filter(r => !r.plugin.startsWith('ponytail')) } })
+  })
+
   on('ui.render', { component: 'AbovePrompt' }, async ($, e, next) => {
     if (e.props.hasSurvey || (await read($, isHidden))) return next(e)
     const dados = await read($, barra)
@@ -136,7 +142,7 @@ export const register: Register = on => {
 
     function Num(p: { k: string; rotulo: string; valor: string; sub: string }) {
       return (
-        <Box key={p.k} flexDirection="column" flexGrow={1} minWidth={150}>
+        <Box key={p.k} flexDirection="column" flexGrow={1}>
           <Text size="caption" dimColor>{p.rotulo}</Text>
           <Text bold>{p.valor}</Text>
           <Text size="caption" dimColor>{p.sub}</Text>
@@ -146,7 +152,7 @@ export const register: Register = on => {
 
     function Chip(p: { nome: string; texto: string; cor: string; pct: number | null; k: string }) {
       return (
-        <Box key={p.k} flexDirection="column" minWidth={110}>
+        <Box key={p.k} flexDirection="column">
           <Text size="caption" color={p.cor}>
             ● <Text size="caption" color="text">{p.nome}</Text> <Text size="caption" dimColor>{p.texto}</Text>
           </Text>
@@ -174,8 +180,8 @@ export const register: Register = on => {
 
     const pctClaude = cinco?.percentUsed ?? null
     return (
-      <Box flexDirection="column" gap="xs">
-        <Box flexDirection="row" flexWrap="wrap" gap="xs" alignItems="center">
+      <Box flexDirection="column" gap={term ? 0 : 1}>
+        <Box flexDirection="row" alignItems="center" gap={1}>
           <Text size="caption" dimColor>delegar</Text>
           {MODOS.map(m => (
             <Button
@@ -206,7 +212,7 @@ export const register: Register = on => {
           <Button key="esconder" label="×" plain onPress={() => update($, isHidden, () => true)} />
         </Box>
         <Box backgroundColor={trilho} height={fino} width="100%" />
-        <Box flexDirection="row" flexWrap="wrap" gap="md">
+        <Box flexDirection="row" gap={2}>
           {Num({
             k: 'claude',
             rotulo: 'Claude (plano)',
@@ -226,13 +232,13 @@ export const register: Register = on => {
             sub: `estimado · custo pago US$ ${(hoje?.custo_usd ?? 0).toFixed(2).replace('.', ',')}`,
           })}
         </Box>
-        <Box flexDirection="row" flexWrap="wrap" gap="sm">
+        <Box flexDirection="row" flexWrap="wrap" gap={2}>
           {chips}
         </Box>
         {rodando ? <Text key="rodando" size="caption" dimColor>rodando…</Text> : null}
         {det === null ? null : (
-          <Box key="detalhe" flexDirection="column" gap="xs">
-            <Box flexDirection="row" gap="sm" alignItems="center">
+          <Box key="detalhe" flexDirection="column">
+            <Box flexDirection="row" gap={1} alignItems="center">
               <Text bold>{det.titulo}</Text>
               <Box flexGrow={1} />
               <Button key="fechar" label="fechar" plain onPress={() => update($, detalhe, () => null)} />
